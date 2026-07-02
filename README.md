@@ -112,6 +112,7 @@
 [![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge)](https://rainier-ps.github.io)
 [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rainier-PS)
 [![Instagram](https://img.shields.io/badge/instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rainier_ps)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rainierps)
 [![Instructables](https://img.shields.io/badge/Instructables-FABF15?style=for-the-badge&logo=instructables&logoColor=black)](https://www.instructables.com/member/Rainier-PS/)
 
 </details>
