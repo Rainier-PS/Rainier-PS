@@ -75,7 +75,7 @@
 
 ### 💼 Experience & Activities
 
-- Garuda Hacks 7.0 — Volunteer  
+- Garuda Hacks 7.0 — Committee  
 - Hack Club — Member  
 - Club Leader — [Hack Club Binus School Semarang](https://hackclubbss.github.io/) 
 - Hack the Hat Elective — Raspberry Pi & Sense HAT  
