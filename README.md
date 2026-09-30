@@ -31,6 +31,7 @@
 
 [![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://www.python.org)
 [![JavaScript](https://img.shields.io/badge/javascript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)](https://en.wikipedia.org/wiki/C_(programming_language))
 [![C++](https://img.shields.io/badge/c%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org)
 [![Arduino](https://img.shields.io/badge/arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)](https://www.arduino.cc)
 [![SQL](https://img.shields.io/badge/sql-lightgrey?style=for-the-badge)](https://en.wikipedia.org/wiki/SQL)
@@ -75,28 +76,19 @@
 
 ### 💼 Experience & Activities
 
-- Garuda Hacks 7.0 — Committee  
-- Hack Club — Member  
-- Club Leader — [Hack Club Binus School Semarang](https://hackclubbss.github.io/) 
-- Hack the Hat Elective — Raspberry Pi & Sense HAT  
-- STEM Club Member  
-- Digital Journalism Elective  
-- RevoU SECC — Coding Camp  
+- Garuda Hacks 7.0 — Committee
+- Hack Club — Member
+- Club Leader — [Hack Club Binus School Semarang](https://hackclubbss.github.io/)
+- Hack the Hat Elective — Raspberry Pi & Sense HAT
+- STEM Club Member
+- Digital Journalism Elective
+- CS50x - Harvard University
+- RevoU SECC — Coding Camp
 
 ---
 
 <details open>
 <summary>More Details</summary>
-
-## 👨‍💻 Social & Stats
-
-<div align="center">
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Rainier-PS&theme=github-dark)
-
-</div>
-
----
 
 ### 🌍 Spoken Languages
 
