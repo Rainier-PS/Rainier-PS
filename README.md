@@ -76,6 +76,7 @@
 
 ### 💼 Experience & Activities
 
+- Garuda Hacks 8.0 — Director (Marketing & Design Department)
 - Garuda Hacks 7.0 — Committee
 - Hack Club — Member
 - Club Leader — [Hack Club Binus School Semarang](https://hackclubbss.github.io/)
